@@ -1,0 +1,1204 @@
+{
+ "_leeme": [
+  "Archivo de datos de Cortia. Súbelo a tu repositorio público 'cortia-legal' con el nombre tarjetas.json.",
+  "Edita los datos con información del sitio oficial de cada banco. Lo que dejes en null o vacío se muestra como 'Por confirmar'.",
+  "fee: anualidad en pesos (0 = sin anualidad). feeNote: aclaración, ej. '+ IVA al año'. cb: % de cashback en TODAS las compras (0 = no da). cbCats: cashback fijo por categoría, ej. [{\"cat\":\"Súper\",\"pct\":3}].",
+  "cbTope: tope de cashback en pesos al mes (el Podio no calcula más que eso).",
+  "Categorías válidas: Súper, Compras en línea, Departamentales, Gasolina, Restaurantes, Viajes, Farmacia, Servicios, Transporte, Entretenimiento.",
+  "Solo cb, cbCats y msiMax entran al Podio (también para tarjetas que el usuario no tiene). Puntos, millas o rangos 'de X% a Y%' van en cbMax/cbNote o beneficios: se muestran pero no se calculan.",
+  "cbMax + cbNote: 'hasta X%' con condiciones (solo se muestra). msiMax/msiMin: MSI en cualquier compra desde ese monto.",
+  "ref: tu enlace de referido o afiliado (debe empezar con https://). Si lo pones, el botón 'Solicitar' usa ese enlace.",
+  "Para agregar una tarjeta nueva, copia un bloque y ponle un id que no exista.",
+  "actualizado: la fecha en que revisaste los datos, ej. '12 nov 2026'. Se muestra en la app.",
+  "catalogo: número de versión del catálogo. Déjalo igual o mayor al de la app (hoy 2); si es menor, la app ignora este archivo."
+ ],
+ "catalogo": 2,
+ "actualizado": "12 nov 2026",
+ "tarjetas": [
+  {
+   "id": "nu",
+   "bank": "Nu",
+   "name": "Nu",
+   "type": "Digital",
+   "net": "Mastercard",
+   "cats": [
+    "sinanualidad",
+    "digital",
+    "empezar"
+   ],
+   "fee": 0,
+   "feeNote": "",
+   "cb": 0,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "MSI en comercios participantes; diferir desde la app puede cobrar intereses",
+   "dias": "Tu fecha de pago aparece en la app",
+   "beneficios": [
+    "Se pide y se maneja desde la app",
+    "Tarjeta digital para compras en línea",
+    "Sin cashback general fijo; hay ofertas puntuales en la app"
+   ],
+   "requisitos": "",
+   "url": "https://nu.com.mx/",
+   "ref": ""
+  },
+  {
+   "id": "plata",
+   "bank": "Plata",
+   "name": "Plata Card",
+   "type": "Digital",
+   "net": "Mastercard",
+   "cats": [
+    "cashback",
+    "digital"
+   ],
+   "fee": null,
+   "feeNote": "",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": 15,
+   "cbNote": "en categorías que activas, con topes",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "MSI en comercios participantes; diferir no siempre es MSI",
+   "dias": "",
+   "beneficios": [
+    "Cashback variable en categorías que tú eliges",
+    "Se maneja desde la app",
+    "Revisa el costo de Plata Plus: no todas las modalidades son gratis"
+   ],
+   "requisitos": "",
+   "url": "https://platacard.mx/",
+   "ref": ""
+  },
+  {
+   "id": "hsbc-2now",
+   "bank": "HSBC",
+   "name": "2Now",
+   "type": "Clásica",
+   "net": "Mastercard",
+   "cats": [
+    "cashback",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "si cumples el gasto mínimo del mes; si no, cobra administración (ref. $186 + IVA al mes)",
+   "cb": 2,
+   "cbCats": [],
+   "cbTope": 850,
+   "cbMax": null,
+   "cbNote": "en compras elegibles",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "MSI y promociones HSBC en comercios participantes",
+   "dias": "",
+   "beneficios": [
+    "2% de cashback en tus compras, sin categorías",
+    "Tope de unos $850 de cashback al mes (≈ $42,500 en compras)",
+    "Se usa como saldo, según las reglas del programa"
+   ],
+   "requisitos": "",
+   "url": "https://www.hsbc.com.mx/tarjetas-de-credito/productos/2now/",
+   "ref": ""
+  },
+  {
+   "id": "rappi",
+   "bank": "Rappi",
+   "name": "RappiCard",
+   "type": "Clásica",
+   "net": "Visa",
+   "cats": [
+    "cashback",
+    "digital",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "",
+   "cb": 1,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": 5,
+   "cbNote": "en campañas; 3% en categorías dentro de Rappi",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "MSI en cientos de comercios participantes",
+   "dias": "Tú eliges tu fecha de pago",
+   "beneficios": [
+    "1% de cashback en todas tus compras",
+    "3% en categorías de Rappi y hasta 5% en campañas",
+    "Compras de más de $500 se pueden diferir con intereses"
+   ],
+   "requisitos": "",
+   "url": "https://rappicard.mx/",
+   "ref": ""
+  },
+  {
+   "id": "costco",
+   "bank": "Banamex",
+   "name": "Costco Banamex",
+   "type": "Clásica",
+   "net": "Mastercard",
+   "cats": [
+    "cashback",
+    "tiendas"
+   ],
+   "fee": 650,
+   "feeNote": "al año (referencia Banxico; confirma si incluye IVA)",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "una vez al año, según tus compras y las reglas de Costco",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "Promociones Costco y MSI participantes",
+   "dias": "",
+   "beneficios": [
+    "Recompensa anual en efectivo o monedero por tus compras",
+    "El porcentaje depende de los términos vigentes",
+    "Requiere membresía Costco"
+   ],
+   "requisitos": "",
+   "url": "https://www.banamex.com/costco",
+   "ref": ""
+  },
+  {
+   "id": "likeu",
+   "bank": "Santander",
+   "name": "LikeU",
+   "type": "Clásica",
+   "net": "Mastercard",
+   "cats": [
+    "cashback",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "si gastas al menos $200 al mes; si no, cobra administración (ref. $169 + IVA)",
+   "cb": null,
+   "cbCats": [
+    {
+     "cat": "Farmacia",
+     "pct": 6
+    },
+    {
+     "cat": "Restaurantes",
+     "pct": 5
+    },
+    {
+     "cat": "Súper",
+     "pct": 1
+    }
+   ],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "con inscripción al programa y topes",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "6% en farmacias, 5% en restaurantes, 4% en telecomunicaciones y 1% en súper",
+    "Requiere inscribirte al programa y tiene topes"
+   ],
+   "requisitos": "",
+   "url": "https://www.santander.com.mx/personas/credito-y-financiamiento/tarjetas-de-credito/likeu.html",
+   "ref": ""
+  },
+  {
+   "id": "didi",
+   "bank": "DiDi",
+   "name": "DiDi Card",
+   "type": "Digital",
+   "net": "Mastercard",
+   "cats": [
+    "cashback",
+    "digital"
+   ],
+   "fee": null,
+   "feeNote": "",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": 6,
+   "cbNote": "en categorías y para usuarios elegibles",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Cashback en compras, con más dentro de DiDi",
+    "Confirma topes y disponibilidad"
+   ],
+   "requisitos": "",
+   "url": "https://www.didi.com/",
+   "ref": ""
+  },
+  {
+   "id": "mp",
+   "bank": "Mercado Pago",
+   "name": "Mercado Pago",
+   "type": "Digital",
+   "net": "Visa",
+   "cats": [
+    "digital",
+    "tiendas"
+   ],
+   "fee": null,
+   "feeNote": "",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "MSI en Mercado Libre y comercios participantes, según tu perfil",
+   "dias": "",
+   "beneficios": [
+    "Útil si compras seguido en Mercado Libre",
+    "La oferta de crédito varía por usuario"
+   ],
+   "requisitos": "",
+   "url": "https://www.mercadopago.com.mx/",
+   "ref": ""
+  },
+  {
+   "id": "openbank",
+   "bank": "Openbank",
+   "name": "Openbank",
+   "type": "Digital",
+   "net": "Mastercard",
+   "cats": [
+    "digital"
+   ],
+   "fee": null,
+   "feeNote": "",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": 6,
+   "msiMin": 1500,
+   "msiNote": "con tarjeta digital",
+   "dias": "",
+   "beneficios": [
+    "Meses sin intereses pagando con la tarjeta digital",
+    "Promociones y cashback según campaña"
+   ],
+   "requisitos": "Confirma disponibilidad y tarifas vigentes",
+   "url": "https://www.openbank.mx/",
+   "ref": ""
+  },
+  {
+   "id": "revolut",
+   "bank": "Revolut",
+   "name": "Revolut",
+   "type": "Digital",
+   "net": "Visa",
+   "cats": [
+    "digital"
+   ],
+   "fee": null,
+   "feeNote": "",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": 3,
+   "msiMin": 500,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Meses sin intereses en compras pequeñas"
+   ],
+   "requisitos": "",
+   "url": "https://www.revolut.com/es-MX/",
+   "ref": ""
+  },
+  {
+   "id": "klar",
+   "bank": "Klar",
+   "name": "Klar",
+   "type": "Digital",
+   "net": "Mastercard",
+   "cats": [
+    "digital",
+    "sinanualidad",
+    "empezar"
+   ],
+   "fee": 0,
+   "feeNote": "en la versión base",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Se pide y se maneja desde la app",
+    "MSI en comercios aliados y ofertas dentro de la app"
+   ],
+   "requisitos": "",
+   "url": "https://klar.mx/",
+   "ref": ""
+  },
+  {
+   "id": "klar-platino",
+   "bank": "Klar",
+   "name": "Klar Platino",
+   "type": "Platino",
+   "net": "Mastercard",
+   "cats": [
+    "cashback",
+    "digital"
+   ],
+   "fee": 1500,
+   "feeNote": "+ IVA al año (referencia)",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": 6,
+   "cbNote": "en gasolina, súper, suscripciones, telecom, movilidad y delivery (de 3% a 6%, con topes)",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Cashback de 3% a 6% en categorías del día a día",
+    "Tiene topes según tu plan"
+   ],
+   "requisitos": "",
+   "url": "https://klar.mx/",
+   "ref": ""
+  },
+  {
+   "id": "stori",
+   "bank": "Stori",
+   "name": "Stori Card",
+   "type": "Clásica",
+   "net": "Mastercard",
+   "cats": [
+    "empezar",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "(reportado)",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Pensada para empezar o reconstruir tu historial de crédito",
+    "Sin cashback general garantizado"
+   ],
+   "requisitos": "",
+   "url": "https://www.storicard.com/",
+   "ref": ""
+  },
+  {
+   "id": "stori-black",
+   "bank": "Stori",
+   "name": "Stori Black",
+   "type": "Black / Infinite",
+   "net": "Mastercard",
+   "cats": [
+    "cashback",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "(reportado)",
+   "cb": 1,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "1% de cashback base en tus compras"
+   ],
+   "requisitos": "Por invitación de Stori",
+   "url": "https://www.storicard.com/",
+   "ref": ""
+  },
+  {
+   "id": "vexi",
+   "bank": "Vexi",
+   "name": "Vexi",
+   "type": "Clásica",
+   "net": "Otra",
+   "cats": [
+    "empezar",
+    "cashback"
+   ],
+   "fee": 0,
+   "feeNote": "(reportado; puede haber comisión de apertura)",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": 5,
+   "cbNote": "según tu nivel y la categoría",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Pensada para empezar tu historial de crédito",
+    "Cashback de 1% a 5% según nivel"
+   ],
+   "requisitos": "",
+   "url": "https://vexi.mx/",
+   "ref": ""
+  },
+  {
+   "id": "uala",
+   "bank": "Ualá",
+   "name": "Ualá",
+   "type": "Digital",
+   "net": "Mastercard",
+   "cats": [
+    "digital",
+    "empezar"
+   ],
+   "fee": null,
+   "feeNote": "",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Se pide y se maneja desde la app"
+   ],
+   "requisitos": "Confirma que el crédito esté disponible en México",
+   "url": "https://www.uala.mx/",
+   "ref": ""
+  },
+  {
+   "id": "hey",
+   "bank": "Hey Banco",
+   "name": "Hey Crédito",
+   "type": "Digital",
+   "net": "Visa",
+   "cats": [
+    "digital",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "(reportado; revisa comisión de administración)",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": 2,
+   "cbNote": "en compras elegibles (por confirmar)",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Banco digital de Banregio, todo desde la app"
+   ],
+   "requisitos": "",
+   "url": "https://banco.hey.inc/",
+   "ref": ""
+  },
+  {
+   "id": "hsbc-zero",
+   "bank": "HSBC",
+   "name": "Zero",
+   "type": "Clásica",
+   "net": "Visa",
+   "cats": [
+    "sinanualidad",
+    "empezar"
+   ],
+   "fee": 0,
+   "feeNote": "si cumples el consumo mínimo; si no, cobra administración (ref. $186 + IVA al mes)",
+   "cb": 0,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Acumula Puntos HSBC Más (no es cashback directo)",
+    "MSI, preventas y campañas participantes"
+   ],
+   "requisitos": "",
+   "url": "https://www.hsbc.com.mx/tarjetas-de-credito/productos/zero/",
+   "ref": ""
+  },
+  {
+   "id": "san-free",
+   "bank": "Santander",
+   "name": "Free",
+   "type": "Clásica",
+   "net": "Mastercard",
+   "cats": [
+    "sinanualidad",
+    "empezar"
+   ],
+   "fee": 0,
+   "feeNote": "usándola cada mes",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Enfocada en no cobrar anualidad"
+   ],
+   "requisitos": "Confirma si sigue disponible para clientes nuevos",
+   "url": "https://www.santander.com.mx/",
+   "ref": ""
+  },
+  {
+   "id": "simplicity",
+   "bank": "Banamex",
+   "name": "Simplicity",
+   "type": "Clásica",
+   "net": "Mastercard",
+   "cats": [
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "usándola cada mes",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Enfocada en no cobrar anualidad"
+   ],
+   "requisitos": "",
+   "url": "https://www.banamex.com/",
+   "ref": ""
+  },
+  {
+   "id": "bbva-azul",
+   "bank": "BBVA",
+   "name": "Azul",
+   "type": "Clásica",
+   "net": "Visa",
+   "cats": [
+    "empezar"
+   ],
+   "fee": 748,
+   "feeNote": "+ IVA al año",
+   "cb": 0,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Acumula Puntos BBVA (referencia: 9% en puntos, no es cashback)",
+    "Las compras a MSI pueden no generar puntos"
+   ],
+   "requisitos": "",
+   "url": "https://www.bbva.mx/personas/productos/tarjetas-de-credito.html",
+   "ref": ""
+  },
+  {
+   "id": "bbva-oro",
+   "bank": "BBVA",
+   "name": "Oro",
+   "type": "Oro",
+   "net": "Visa",
+   "cats": [],
+   "fee": 1151,
+   "feeNote": "+ IVA al año",
+   "cb": 0,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Acumula Puntos BBVA (referencia: 11% en puntos, no es cashback)"
+   ],
+   "requisitos": "",
+   "url": "https://www.bbva.mx/personas/productos/tarjetas-de-credito.html",
+   "ref": ""
+  },
+  {
+   "id": "banorte-clasica",
+   "bank": "Banorte",
+   "name": "Clásica",
+   "type": "Clásica",
+   "net": "Visa",
+   "cats": [
+    "empezar"
+   ],
+   "fee": 695,
+   "feeNote": "+ IVA al año (referencia CONDUSEF)",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Acumula recompensas del programa de Banorte",
+    "Buenas campañas de MSI en comercios participantes"
+   ],
+   "requisitos": "",
+   "url": "https://www.banorte.com/",
+   "ref": ""
+  },
+  {
+   "id": "banorte-oro",
+   "bank": "Banorte",
+   "name": "Oro",
+   "type": "Oro",
+   "net": "Visa",
+   "cats": [],
+   "fee": null,
+   "feeNote": "",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Acumula recompensas del programa de Banorte"
+   ],
+   "requisitos": "",
+   "url": "https://www.banorte.com/",
+   "ref": ""
+  },
+  {
+   "id": "scotia-travel",
+   "bank": "Scotiabank",
+   "name": "Travel Clásica",
+   "type": "Clásica",
+   "net": "Visa",
+   "cats": [
+    "viajes"
+   ],
+   "fee": 760,
+   "feeNote": "+ IVA al año (referencia anterior)",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Acumula puntos para viajes"
+   ],
+   "requisitos": "",
+   "url": "https://www.scotiabank.com.mx/personas/tarjetas-de-credito/",
+   "ref": ""
+  },
+  {
+   "id": "scotia-ideal",
+   "bank": "Scotiabank",
+   "name": "IDEAL",
+   "type": "Clásica",
+   "net": "Visa",
+   "cats": [
+    "cashback",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "(revisa comisión de administración)",
+   "cb": 0.5,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "0.5% de cashback reportado en tus compras"
+   ],
+   "requisitos": "",
+   "url": "https://www.scotiabank.com.mx/personas/tarjetas-de-credito/ideal.aspx",
+   "ref": ""
+  },
+  {
+   "id": "bancoppel",
+   "bank": "BanCoppel",
+   "name": "BanCoppel",
+   "type": "Clásica",
+   "net": "Visa",
+   "cats": [
+    "empezar",
+    "tiendas",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "(según comparativos; revisa comisiones)",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Accesible para empezar tu historial",
+    "Promociones en Coppel"
+   ],
+   "requisitos": "",
+   "url": "https://www.bancoppel.com/",
+   "ref": ""
+  },
+  {
+   "id": "banregio-mas",
+   "bank": "Banregio",
+   "name": "Más",
+   "type": "Clásica",
+   "net": "Visa",
+   "cats": [
+    "cashback",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "(reportado)",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": 1,
+   "cbNote": "en compras generales (confirma si se abona en saldo o puntos)",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Recompensas de 1% en compras generales"
+   ],
+   "requisitos": "",
+   "url": "https://www.banregio.com/",
+   "ref": ""
+  },
+  {
+   "id": "banregio-platinum",
+   "bank": "Banregio",
+   "name": "Platinum",
+   "type": "Platino",
+   "net": "Visa",
+   "cats": [
+    "cashback",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "(reportado)",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": 1.5,
+   "cbNote": "según el tipo de compra (de 1.25% a 1.5%)",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Beneficios Visa Platinum",
+    "Recompensas de 1.25% a 1.5%"
+   ],
+   "requisitos": "",
+   "url": "https://www.banregio.com/",
+   "ref": ""
+  },
+  {
+   "id": "banregio-win",
+   "bank": "Banregio",
+   "name": "Win",
+   "type": "Clásica",
+   "net": "Visa",
+   "cats": [
+    "cashback",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "(reportado)",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": 2,
+   "cbNote": "en línea con la tarjeta virtual; 1% con la física (confirma vigencia)",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Más recompensa comprando en línea con la tarjeta virtual"
+   ],
+   "requisitos": "",
+   "url": "https://www.banregio.com/",
+   "ref": ""
+  },
+  {
+   "id": "walmart-invex",
+   "bank": "Invex",
+   "name": "Walmart Invex",
+   "type": "Clásica",
+   "net": "Otra",
+   "cats": [
+    "cashback",
+    "tiendas",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "(revisa comisión de administración)",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": 3.5,
+   "cbNote": "en Walmart (referencia; confirma topes y dónde aplica)",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "MSI en Walmart y comercios participantes",
+   "dias": "",
+   "beneficios": [
+    "Recompensas en Walmart"
+   ],
+   "requisitos": "",
+   "url": "https://www.invextarjetas.com.mx/",
+   "ref": ""
+  },
+  {
+   "id": "sams-invex",
+   "bank": "Invex",
+   "name": "Sam's Club Invex",
+   "type": "Clásica",
+   "net": "Otra",
+   "cats": [
+    "cashback",
+    "tiendas",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "(revisa cualquier cuota adicional)",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": 3.5,
+   "cbNote": "en Sam's Club (referencia; confirma condiciones)",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "MSI en Sam's Club y comercios participantes",
+   "dias": "",
+   "beneficios": [
+    "Recompensas en Sam's Club"
+   ],
+   "requisitos": "",
+   "url": "https://www.invextarjetas.com.mx/",
+   "ref": ""
+  },
+  {
+   "id": "invex-voyage",
+   "bank": "Invex",
+   "name": "Voyage",
+   "type": "Platino",
+   "net": "Otra",
+   "cats": [
+    "cashback",
+    "viajes",
+    "premium"
+   ],
+   "fee": 2903,
+   "feeNote": "+ IVA al año (referencia)",
+   "cb": 1,
+   "cbCats": [
+    {
+     "cat": "Viajes",
+     "pct": 2
+    }
+   ],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "en Travel Cash, sujeto a términos",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "1% en compras generales y 2% en viajes, en Travel Cash"
+   ],
+   "requisitos": "",
+   "url": "https://www.invextarjetas.com.mx/",
+   "ref": ""
+  },
+  {
+   "id": "liv-visa",
+   "bank": "Liverpool",
+   "name": "Liverpool Visa",
+   "type": "Clásica",
+   "net": "Visa",
+   "cats": [
+    "tiendas"
+   ],
+   "fee": null,
+   "feeNote": "",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "Meses sin intereses en Liverpool",
+   "dias": "",
+   "beneficios": [
+    "Se usa en Liverpool y en cualquier comercio que acepte Visa",
+    "Monedero y promociones para clientes Liverpool"
+   ],
+   "requisitos": "",
+   "url": "https://www.liverpool.com.mx/",
+   "ref": ""
+  },
+  {
+   "id": "liv-dep",
+   "bank": "Liverpool",
+   "name": "Liverpool Departamental",
+   "type": "Departamental",
+   "net": "Otra",
+   "cats": [
+    "tiendas"
+   ],
+   "fee": null,
+   "feeNote": "",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "Meses sin intereses en Liverpool",
+   "dias": "",
+   "beneficios": [
+    "Solo se usa en tiendas Liverpool y comercios afiliados"
+   ],
+   "requisitos": "",
+   "url": "https://www.liverpool.com.mx/",
+   "ref": ""
+  },
+  {
+   "id": "palacio",
+   "bank": "Palacio de Hierro",
+   "name": "Palacio de Hierro",
+   "type": "Departamental",
+   "net": "Otra",
+   "cats": [
+    "tiendas",
+    "premium"
+   ],
+   "fee": null,
+   "feeNote": "",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "Meses sin intereses en Palacio de Hierro",
+   "dias": "",
+   "beneficios": [
+    "Solo se usa en Palacio de Hierro"
+   ],
+   "requisitos": "",
+   "url": "https://www.elpalaciodehierro.com/",
+   "ref": ""
+  },
+  {
+   "id": "volaris",
+   "bank": "Invex",
+   "name": "Volaris Invex",
+   "type": "Clásica",
+   "net": "Visa",
+   "cats": [
+    "viajes",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "en la versión 0",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Beneficios al volar con Volaris"
+   ],
+   "requisitos": "",
+   "url": "https://www.invextarjetas.com.mx/",
+   "ref": ""
+  },
+  {
+   "id": "aeromexico",
+   "bank": "Santander",
+   "name": "Aeroméxico",
+   "type": "Platino",
+   "net": "Visa",
+   "cats": [
+    "viajes",
+    "premium"
+   ],
+   "fee": null,
+   "feeNote": "",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Acumula para viajar con Aeroméxico"
+   ],
+   "requisitos": "",
+   "url": "https://www.santander.com.mx/",
+   "ref": ""
+  },
+  {
+   "id": "amex-gold-elite",
+   "bank": "American Express",
+   "name": "Gold Elite",
+   "type": "Oro",
+   "net": "American Express",
+   "cats": [
+    "premium"
+   ],
+   "fee": 1700,
+   "feeNote": "+ IVA al año",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Acumula puntos Membership Rewards (no es cashback)",
+    "Hasta 3 tarjetas adicionales sin costo"
+   ],
+   "requisitos": "",
+   "url": "https://www.americanexpress.com/es-mx/",
+   "ref": ""
+  },
+  {
+   "id": "amex-gold",
+   "bank": "American Express",
+   "name": "Gold",
+   "type": "Oro",
+   "net": "American Express",
+   "cats": [
+    "premium"
+   ],
+   "fee": null,
+   "feeNote": "",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Acumula puntos Membership Rewards",
+    "Es tarjeta de servicio: se paga completa cada mes"
+   ],
+   "requisitos": "",
+   "url": "https://www.americanexpress.com/es-mx/",
+   "ref": ""
+  },
+  {
+   "id": "amex-plat",
+   "bank": "American Express",
+   "name": "Platinum",
+   "type": "Platino",
+   "net": "American Express",
+   "cats": [
+    "premium",
+    "viajes"
+   ],
+   "fee": null,
+   "feeNote": "",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Acumula puntos Membership Rewards",
+    "Beneficios de viaje y salas VIP",
+    "Hay versión de crédito ($4,200 + IVA) y de servicio"
+   ],
+   "requisitos": "",
+   "url": "https://www.americanexpress.com/es-mx/",
+   "ref": ""
+  }
+ ]
+}
