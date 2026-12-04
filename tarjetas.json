@@ -10,10 +10,10 @@
   "ref: tu enlace de referido o afiliado (debe empezar con https://). Si lo pones, el botón 'Solicitar' usa ese enlace.",
   "Para agregar una tarjeta nueva, copia un bloque y ponle un id que no exista.",
   "actualizado: la fecha en que revisaste los datos, ej. '12 nov 2026'. Se muestra en la app.",
-  "catalogo: número de versión del catálogo. Déjalo igual o mayor al de la app (hoy 2); si es menor, la app ignora este archivo."
+  "catalogo: número de versión del catálogo. Déjalo igual o mayor al de la app (hoy 3); si es menor, la app ignora este archivo."
  ],
- "catalogo": 2,
- "actualizado": "12 nov 2026",
+ "catalogo": 3,
+ "actualizado": "28 nov 2026",
  "tarjetas": [
   {
    "id": "nu",
@@ -56,21 +56,21 @@
     "cashback",
     "digital"
    ],
-   "fee": null,
-   "feeNote": "",
+   "fee": 199,
+   "feeNote": "al año (se puede exentar con promociones)",
    "cb": null,
    "cbCats": [],
    "cbTope": null,
    "cbMax": 15,
-   "cbNote": "en categorías que activas, con topes",
+   "cbNote": "en hasta 4 categorías que eliges cada mes; 1% en todo solo con Plata Plus; tope $3,000 al mes",
    "msiMax": null,
    "msiMin": null,
    "msiNote": "MSI en comercios participantes; diferir no siempre es MSI",
-   "dias": "",
+   "dias": "Hasta 60 días para pagar",
    "beneficios": [
-    "Cashback variable en categorías que tú eliges",
-    "Se maneja desde la app",
-    "Revisa el costo de Plata Plus: no todas las modalidades son gratis"
+    "Hasta 15% en 4 categorías que eliges cada mes",
+    "1% en todo con Plata Plus (membresía de hasta $99 al mes)",
+    "Hasta 60 días para pagar"
    ],
    "requisitos": "",
    "url": "https://platacard.mx/",
@@ -87,22 +87,22 @@
     "sinanualidad"
    ],
    "fee": 0,
-   "feeNote": "si cumples el gasto mínimo del mes; si no, cobra administración (ref. $186 + IVA al mes)",
+   "feeNote": "si gastas al menos $3,500 al mes; si no, cobra $186 ese mes",
    "cb": 2,
    "cbCats": [],
    "cbTope": 850,
    "cbMax": null,
-   "cbNote": "en compras elegibles",
+   "cbNote": "en todo, menos compras a MSI",
    "msiMax": null,
    "msiMin": null,
    "msiNote": "MSI y promociones HSBC en comercios participantes",
    "dias": "",
    "beneficios": [
-    "2% de cashback en tus compras, sin categorías",
-    "Tope de unos $850 de cashback al mes (≈ $42,500 en compras)",
-    "Se usa como saldo, según las reglas del programa"
+    "2% de cashback en todo, menos MSI",
+    "Tope de $850 por periodo (primeros $42,500 de compras)",
+    "No da cashback en efectivo, impuestos, casinos ni casas de cambio"
    ],
-   "requisitos": "",
+   "requisitos": "Ingreso mínimo de $15,000 al mes",
    "url": "https://www.hsbc.com.mx/tarjetas-de-credito/productos/2now/",
    "ref": ""
   },
@@ -123,15 +123,15 @@
    "cbCats": [],
    "cbTope": null,
    "cbMax": 5,
-   "cbNote": "en campañas; 3% en categorías dentro de Rappi",
+   "cbNote": "3% en Rappi (5% con Rappi Pro Black) y en tarjetas de regalo; tope anual de referencia $1,500",
    "msiMax": null,
    "msiMin": null,
    "msiNote": "MSI en cientos de comercios participantes",
    "dias": "Tú eliges tu fecha de pago",
    "beneficios": [
-    "1% de cashback en todas tus compras",
-    "3% en categorías de Rappi y hasta 5% en campañas",
-    "Compras de más de $500 se pueden diferir con intereses"
+    "1% en todo, 3% en Rappi y en tarjetas de regalo (Amazon, Starbucks, Xbox…)",
+    "5% en Rappi con Rappi Pro Black",
+    "MSI no generan cashback"
    ],
    "requisitos": "",
    "url": "https://rappicard.mx/",
@@ -190,22 +190,27 @@
      "pct": 5
     },
     {
+     "cat": "Servicios",
+     "pct": 4
+    },
+    {
      "cat": "Súper",
      "pct": 1
     }
    ],
-   "cbTope": null,
+   "cbTope": 500,
    "cbMax": null,
-   "cbNote": "con inscripción al programa y topes",
+   "cbNote": "en comercios participantes (servicios = telefonía e internet); ya no da en gasolina ni entretenimiento",
    "msiMax": null,
    "msiMin": null,
    "msiNote": "",
    "dias": "",
    "beneficios": [
-    "6% en farmacias, 5% en restaurantes, 4% en telecomunicaciones y 1% en súper",
-    "Requiere inscribirte al programa y tiene topes"
+    "Farmacias 6%, restaurantes 5%, telefonía e internet 4%, súper 1%",
+    "Tope de $500 de cashback al mes",
+    "MSI no generan cashback"
    ],
-   "requisitos": "",
+   "requisitos": "Ingreso mínimo de $7,500 al mes",
    "url": "https://www.santander.com.mx/personas/credito-y-financiamiento/tarjetas-de-credito/likeu.html",
    "ref": ""
   },
@@ -219,20 +224,30 @@
     "cashback",
     "digital"
    ],
-   "fee": null,
-   "feeNote": "",
+   "fee": 0,
+   "feeNote": "de por vida, sin gasto mínimo",
    "cb": null,
-   "cbCats": [],
-   "cbTope": null,
+   "cbCats": [
+    {
+     "cat": "Súper",
+     "pct": 2
+    },
+    {
+     "cat": "Gasolina",
+     "pct": 2
+    }
+   ],
+   "cbTope": 200,
    "cbMax": 6,
-   "cbNote": "en categorías y para usuarios elegibles",
+   "cbNote": "y 6% en una categoría que eliges cada mes (aerolíneas, mascotas, telefonía, cines, videojuegos o farmacia; tope $300)",
    "msiMax": null,
    "msiMin": null,
-   "msiNote": "",
+   "msiNote": "Las compras a MSI no generan cashback",
    "dias": "",
    "beneficios": [
-    "Cashback en compras, con más dentro de DiDi",
-    "Confirma topes y disponibilidad"
+    "2% en súper, gasolina y dentro de DiDi (viajes, DiDi Food y DiDi Pay)",
+    "6% en una categoría que eliges cada mes, con tope de $300",
+    "Tope total de $500 de cashback al mes"
    ],
    "requisitos": "",
    "url": "https://www.didi.com/",
@@ -248,16 +263,16 @@
     "digital",
     "tiendas"
    ],
-   "fee": null,
-   "feeNote": "",
+   "fee": 0,
+   "feeNote": "sin comisiones",
    "cb": null,
    "cbCats": [],
    "cbTope": null,
-   "cbMax": null,
-   "cbNote": "",
+   "cbMax": 5,
+   "cbNote": "solo con Meli+: 5% en súper y 2% en Mercado Libre, en Meli Dólar; tope $150 al mes",
    "msiMax": null,
    "msiMin": null,
-   "msiNote": "MSI en Mercado Libre y comercios participantes, según tu perfil",
+   "msiNote": "Hasta 24 MSI en Mercado Libre y tiendas participantes",
    "dias": "",
    "beneficios": [
     "Útil si compras seguido en Mercado Libre",
@@ -281,8 +296,8 @@
    "cb": null,
    "cbCats": [],
    "cbTope": null,
-   "cbMax": null,
-   "cbNote": "",
+   "cbMax": 3,
+   "cbNote": "en pagos digitales y sin contacto; requiere cuenta Open+; tope $500 al mes",
    "msiMax": 6,
    "msiMin": 1500,
    "msiNote": "con tarjeta digital",
@@ -339,7 +354,7 @@
    "cbCats": [],
    "cbTope": null,
    "cbMax": null,
-   "cbNote": "",
+   "cbNote": "solo al llegar al nivel Plus (gastando $3,000 o más al mes)",
    "msiMax": null,
    "msiMin": null,
    "msiNote": "",
@@ -376,6 +391,65 @@
    "beneficios": [
     "Cashback de 3% a 6% en categorías del día a día",
     "Tiene topes según tu plan"
+   ],
+   "requisitos": "",
+   "url": "https://klar.mx/",
+   "ref": ""
+  },
+  {
+   "id": "uber-klar",
+   "bank": "Klar",
+   "name": "Uber Card",
+   "type": "Clásica",
+   "net": "Mastercard",
+   "cats": [
+    "cashback",
+    "digital",
+    "sinanualidad"
+   ],
+   "fee": 0,
+   "feeNote": "",
+   "cb": 1,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": 7,
+   "cbNote": "7% en viajes Uber y 2% en Uber Eats",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "1% en todo",
+    "7% en viajes Uber y 2% en Uber Eats"
+   ],
+   "requisitos": "",
+   "url": "https://klar.mx/",
+   "ref": ""
+  },
+  {
+   "id": "uber-klar-platino",
+   "bank": "Klar",
+   "name": "Uber Card Platino",
+   "type": "Platino",
+   "net": "Mastercard",
+   "cats": [
+    "cashback",
+    "digital"
+   ],
+   "fee": 2000,
+   "feeNote": "al año; $0 si gastas $60,000 en 3 meses",
+   "cb": 3,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": 10,
+   "cbNote": "10% en viajes Uber y 5% en Uber Eats",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "3% en todo",
+    "10% en viajes Uber y 5% en Uber Eats"
    ],
    "requisitos": "",
    "url": "https://klar.mx/",
@@ -449,12 +523,12 @@
     "cashback"
    ],
    "fee": 0,
-   "feeNote": "(reportado; puede haber comisión de apertura)",
+   "feeNote": "(puede haber comisión de apertura de $490)",
    "cb": null,
    "cbCats": [],
    "cbTope": null,
    "cbMax": 5,
-   "cbNote": "según tu nivel y la categoría",
+   "cbNote": "de 1% a 5% según tu nivel; tope $3,000 al mes",
    "msiMax": null,
    "msiMin": null,
    "msiNote": "",
@@ -506,12 +580,12 @@
     "sinanualidad"
    ],
    "fee": 0,
-   "feeNote": "(reportado; revisa comisión de administración)",
+   "feeNote": "(revisa comisión de administración)",
    "cb": null,
    "cbCats": [],
    "cbTope": null,
-   "cbMax": 2,
-   "cbNote": "en compras elegibles (por confirmar)",
+   "cbMax": null,
+   "cbNote": "solo en promociones temporales",
    "msiMax": null,
    "msiMin": null,
    "msiNote": "",
@@ -534,7 +608,7 @@
     "empezar"
    ],
    "fee": 0,
-   "feeNote": "si cumples el consumo mínimo; si no, cobra administración (ref. $186 + IVA al mes)",
+   "feeNote": "si gastas al menos $300 al mes; si no, cobra $186",
    "cb": 0,
    "cbCats": [],
    "cbTope": null,
@@ -548,7 +622,7 @@
     "Acumula Puntos HSBC Más (no es cashback directo)",
     "MSI, preventas y campañas participantes"
    ],
-   "requisitos": "",
+   "requisitos": "Ingreso mínimo de $25,000 al mes ($5,000 con nómina HSBC)",
    "url": "https://www.hsbc.com.mx/tarjetas-de-credito/productos/zero/",
    "ref": ""
   },
@@ -583,14 +657,40 @@
   {
    "id": "simplicity",
    "bank": "Banamex",
-   "name": "Simplicity",
+   "name": "Joy",
    "type": "Clásica",
    "net": "Mastercard",
    "cats": [
     "sinanualidad"
    ],
    "fee": 0,
-   "feeNote": "usándola cada mes",
+   "feeNote": "si gastas al menos $300 al mes; si no, cobra $149",
+   "cb": 0,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "Antes se llamaba Simplicity",
+    "Sin programa de recompensas"
+   ],
+   "requisitos": "Ingreso mínimo de $7,000 al mes",
+   "url": "https://www.banamex.com/",
+   "ref": ""
+  },
+  {
+   "id": "banamex-oro",
+   "bank": "Banamex",
+   "name": "Oro",
+   "type": "Oro",
+   "net": "Mastercard",
+   "cats": [],
+   "fee": 1230,
+   "feeNote": "al año, se cobra $102.50 cada mes (con nómina Banamex se bonifica)",
    "cb": null,
    "cbCats": [],
    "cbTope": null,
@@ -601,10 +701,39 @@
    "msiNote": "",
    "dias": "",
    "beneficios": [
-    "Enfocada en no cobrar anualidad"
+    "7% en Puntos Premia; doble en gasolina",
+    "MSI no generan puntos"
+   ],
+   "requisitos": "Ingreso mínimo de $7,000 al mes",
+   "url": "https://www.banamex.com/latarjeta",
+   "ref": ""
+  },
+  {
+   "id": "banamex-platinum",
+   "bank": "Banamex",
+   "name": "Platinum",
+   "type": "Platino",
+   "net": "Mastercard",
+   "cats": [
+    "premium"
+   ],
+   "fee": 2725,
+   "feeNote": "al año, se cobra $227.08 cada mes (con nómina Banamex se bonifica)",
+   "cb": null,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "10% en Puntos Premia",
+    "MSI no generan puntos"
    ],
    "requisitos": "",
-   "url": "https://www.banamex.com/",
+   "url": "https://www.banamex.com/latarjeta",
    "ref": ""
   },
   {
@@ -628,10 +757,37 @@
    "msiNote": "",
    "dias": "",
    "beneficios": [
-    "Acumula Puntos BBVA (referencia: 9% en puntos, no es cashback)",
-    "Las compras a MSI pueden no generar puntos"
+    "9% de cada compra en Puntos BBVA (≈0.9%; no en MSI)"
    ],
    "requisitos": "",
+   "url": "https://www.bbva.mx/personas/productos/tarjetas-de-credito.html",
+   "ref": ""
+  },
+  {
+   "id": "bbva-start",
+   "bank": "BBVA",
+   "name": "Start",
+   "type": "Clásica",
+   "net": "Visa",
+   "cats": [
+    "sinanualidad",
+    "empezar"
+   ],
+   "fee": 0,
+   "feeNote": "de por vida",
+   "cb": 0,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "9% de cada compra en Puntos BBVA (≈0.9%; no en MSI)"
+   ],
+   "requisitos": "Ingreso mínimo de $2,000 al mes",
    "url": "https://www.bbva.mx/personas/productos/tarjetas-de-credito.html",
    "ref": ""
   },
@@ -654,9 +810,36 @@
    "msiNote": "",
    "dias": "",
    "beneficios": [
-    "Acumula Puntos BBVA (referencia: 11% en puntos, no es cashback)"
+    "11% de cada compra en Puntos BBVA (≈1.1%; no en MSI)"
    ],
-   "requisitos": "",
+   "requisitos": "Ingreso mínimo de $20,000 al mes",
+   "url": "https://www.bbva.mx/personas/productos/tarjetas-de-credito.html",
+   "ref": ""
+  },
+  {
+   "id": "bbva-platinum",
+   "bank": "BBVA",
+   "name": "Platinum",
+   "type": "Platino",
+   "net": "Visa",
+   "cats": [
+    "premium"
+   ],
+   "fee": 2579,
+   "feeNote": "+ IVA al año; gratis desde el 2.º año si compras $750,000 o más al año",
+   "cb": 0,
+   "cbCats": [],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "15% de cada compra en Puntos BBVA (≈1.5%; no en MSI)"
+   ],
+   "requisitos": "Ingreso mínimo de $50,000 al mes",
    "url": "https://www.bbva.mx/personas/productos/tarjetas-de-credito.html",
    "ref": ""
   },
@@ -670,7 +853,7 @@
     "empezar"
    ],
    "fee": 695,
-   "feeNote": "+ IVA al año (referencia CONDUSEF)",
+   "feeNote": "+ IVA al año; el 1.er año sin costo si gastas $3,000 en los primeros 30 días",
    "cb": null,
    "cbCats": [],
    "cbTope": null,
@@ -681,8 +864,7 @@
    "msiNote": "",
    "dias": "",
    "beneficios": [
-    "Acumula recompensas del programa de Banorte",
-    "Buenas campañas de MSI en comercios participantes"
+    "1 punto Recompensa Total por cada $10"
    ],
    "requisitos": "",
    "url": "https://www.banorte.com/",
@@ -695,8 +877,8 @@
    "type": "Oro",
    "net": "Visa",
    "cats": [],
-   "fee": null,
-   "feeNote": "",
+   "fee": 1100,
+   "feeNote": "+ IVA al año; el 1.er año sin costo si gastas $6,000 en los primeros 30 días",
    "cb": null,
    "cbCats": [],
    "cbTope": null,
@@ -707,7 +889,7 @@
    "msiNote": "",
    "dias": "",
    "beneficios": [
-    "Acumula recompensas del programa de Banorte"
+    "1 punto Recompensa Total por cada $10"
    ],
    "requisitos": "",
    "url": "https://www.banorte.com/",
@@ -837,21 +1019,21 @@
     "sinanualidad"
    ],
    "fee": 0,
-   "feeNote": "(reportado)",
-   "cb": null,
+   "feeNote": "sin gasto mínimo",
+   "cb": 1.25,
    "cbCats": [],
-   "cbTope": null,
-   "cbMax": 1.5,
-   "cbNote": "según el tipo de compra (de 1.25% a 1.5%)",
+   "cbTope": 6000,
+   "cbMax": null,
+   "cbNote": "en todas tus compras",
    "msiMax": null,
    "msiMin": null,
    "msiNote": "",
    "dias": "",
    "beneficios": [
-    "Beneficios Visa Platinum",
-    "Recompensas de 1.25% a 1.5%"
+    "1.25% de cashback en todo",
+    "Tope de $6,000 de cashback al mes"
    ],
-   "requisitos": "",
+   "requisitos": "Ingreso mínimo de $75,000 al mes",
    "url": "https://www.banregio.com/",
    "ref": ""
   },
@@ -866,21 +1048,77 @@
     "sinanualidad"
    ],
    "fee": 0,
-   "feeNote": "(reportado)",
-   "cb": null,
-   "cbCats": [],
-   "cbTope": null,
-   "cbMax": 2,
-   "cbNote": "en línea con la tarjeta virtual; 1% con la física (confirma vigencia)",
+   "feeNote": "sin gasto mínimo",
+   "cb": 1,
+   "cbCats": [
+    {
+     "cat": "Compras en línea",
+     "pct": 2
+    }
+   ],
+   "cbTope": 6000,
+   "cbMax": null,
+   "cbNote": "2% en línea con la tarjeta virtual, 1% con la física",
    "msiMax": null,
    "msiMin": null,
    "msiNote": "",
    "dias": "",
    "beneficios": [
-    "Más recompensa comprando en línea con la tarjeta virtual"
+    "1% en compras físicas y 2% en línea con la tarjeta virtual",
+    "Tope de $6,000 de cashback al mes",
+    "Si retiras el cashback en efectivo, tiene retención de 20%"
+   ],
+   "requisitos": "Ingreso mínimo de $50,000 al mes; trámite en sucursal",
+   "url": "https://www.banregio.com/",
+   "ref": ""
+  },
+  {
+   "id": "banbajio-clasica",
+   "bank": "BanBajío",
+   "name": "Clásica",
+   "type": "Clásica",
+   "net": "Visa",
+   "cats": [
+    "cashback"
+   ],
+   "fee": 700,
+   "feeNote": "al año",
+   "cb": null,
+   "cbCats": [
+    {
+     "cat": "Súper",
+     "pct": 2
+    },
+    {
+     "cat": "Gasolina",
+     "pct": 2
+    },
+    {
+     "cat": "Restaurantes",
+     "pct": 1
+    },
+    {
+     "cat": "Farmacia",
+     "pct": 1
+    },
+    {
+     "cat": "Viajes",
+     "pct": 1
+    }
+   ],
+   "cbTope": null,
+   "cbMax": null,
+   "cbNote": "tope anual de $65,000",
+   "msiMax": null,
+   "msiMin": null,
+   "msiNote": "",
+   "dias": "",
+   "beneficios": [
+    "2% en súper y gasolina",
+    "1% en restaurantes, farmacias, viajes y escuelas"
    ],
    "requisitos": "",
-   "url": "https://www.banregio.com/",
+   "url": "https://www.bb.com.mx/",
    "ref": ""
   },
   {
@@ -1069,7 +1307,7 @@
     "sinanualidad"
    ],
    "fee": 0,
-   "feeNote": "en la versión 0",
+   "feeNote": "si gastas al menos $500 al mes; si no, cobra $202",
    "cb": null,
    "cbCats": [],
    "cbTope": null,
@@ -1080,9 +1318,10 @@
    "msiNote": "",
    "dias": "",
    "beneficios": [
-    "Beneficios al volar con Volaris"
+    "15 puntos altitude por cada $20 en Volaris y 5 en otras compras",
+    "2 maletas documentadas gratis al año"
    ],
-   "requisitos": "",
+   "requisitos": "Ingreso mínimo de $10,000 al mes",
    "url": "https://www.invextarjetas.com.mx/",
    "ref": ""
   },
@@ -1124,7 +1363,7 @@
     "premium"
    ],
    "fee": 1700,
-   "feeNote": "+ IVA al año",
+   "feeNote": "+ IVA al año (el 1.er año gratis)",
    "cb": null,
    "cbCats": [],
    "cbTope": null,
@@ -1135,10 +1374,9 @@
    "msiNote": "",
    "dias": "",
    "beneficios": [
-    "Acumula puntos Membership Rewards (no es cashback)",
-    "Hasta 3 tarjetas adicionales sin costo"
+    "1 punto Membership Rewards por cada dólar"
    ],
-   "requisitos": "",
+   "requisitos": "Ingreso mínimo de $15,000 al mes",
    "url": "https://www.americanexpress.com/es-mx/",
    "ref": ""
   },
@@ -1180,23 +1418,22 @@
     "premium",
     "viajes"
    ],
-   "fee": null,
-   "feeNote": "",
+   "fee": 4200,
+   "feeNote": "al año (el 1.er año gratis)",
    "cb": null,
    "cbCats": [],
    "cbTope": null,
    "cbMax": null,
    "cbNote": "",
-   "msiMax": null,
-   "msiMin": null,
-   "msiNote": "",
+   "msiMax": 3,
+   "msiMin": 6000,
+   "msiNote": "3 MSI automáticos en compras de más de $6,000",
    "dias": "",
    "beneficios": [
-    "Acumula puntos Membership Rewards",
-    "Beneficios de viaje y salas VIP",
-    "Hay versión de crédito ($4,200 + IVA) y de servicio"
+    "1 punto Membership Rewards por cada dólar",
+    "3 MSI automáticos en compras de más de $6,000"
    ],
-   "requisitos": "",
+   "requisitos": "Ingreso mínimo de $30,000 al mes",
    "url": "https://www.americanexpress.com/es-mx/",
    "ref": ""
   }
