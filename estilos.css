@@ -17,3 +17,7 @@ a{color:var(--brand)}
 @media (prefers-color-scheme:dark){a{color:#4fd1b8}}
 .nav{display:flex;gap:16px;margin-top:14px}.nav a{color:#fff;font-weight:600}
 footer{max-width:760px;margin:0 auto;padding:0 20px 40px;color:var(--muted);font-size:.9rem}
+.langs{display:flex;gap:6px;margin-top:16px}
+.langs a{color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;padding:5px 12px;border-radius:99px;border:1px solid rgba(255,255,255,.35)}
+.langs a.on{background:#fff;color:var(--brand)}
+[hidden]{display:none!important}
